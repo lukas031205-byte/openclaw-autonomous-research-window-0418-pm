@@ -1,0 +1,12 @@
+======================================================================
+EXP 1: VAE Latent Perturbation (COCO val2017)
+======================================================================
+
+[1/6] Loading COCO val2017 (cached)...
+  Total COCO val images: 5000
+  Loaded 50 images, shape=torch.Size([50, 3, 512, 512])
+
+[2/6] Loading SD-VAE-FT-MSE (CPU)...
+  VAE config: latent_ch=3
+
+[3/6] Encoding images to VAE latent space...
